@@ -156,8 +156,8 @@
     "visivel" : true,
     "titulo" : "Plano Mensal - Drenagem / Relaxante / Terapêutica",
     "sessoes" : 4,
-    "preco" : 375,
-    "desconto" : 25,
+    "preco" : 396,
+    "desconto" : 26,
     "descricao" : "Pagamento no cartão terá acréscimo de 5%",
     "protocolos" : [
       "4 sessões",
@@ -170,7 +170,7 @@
     "visivel" : true,
     "titulo" : "Plano Mensal - Modeladora Zen",
     "sessoes" : 4,
-    "preco" : 396,
+    "preco" : 418,
     "desconto" : 27,
     "descricao" : "Pagamento no cartão terá acréscimo de 5%",
     "protocolos" : [
@@ -184,8 +184,8 @@
     "visivel" : true,
     "titulo" : "Drenagem / Relaxante / Terapêutica - 4 sessões",
     "sessoes" : 4,
-    "preco" : 459,
-    "desconto" : 8,
+    "preco" : 485,
+    "desconto" : 10,
     "descricao" : "Pagamento no cartão terá acréscimo de 5%",
     "protocolos" : [
       "4 sessões",
@@ -198,7 +198,7 @@
     "visivel" : true,
     "titulo" : "Modeladora Zen - 4 sessões",
     "sessoes" : 4,
-    "preco" : 499,
+    "preco" : 527,
     "desconto" : 8,
     "descricao" : "Pagamento no cartão terá acréscimo de 5%",
     "protocolos" : [
