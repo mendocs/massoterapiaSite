@@ -1,0 +1,239 @@
+[
+  {
+    "id" : "pacote1",
+    "visivel" : false,
+    "titulo" : "Pacote 1: 5 sessões de estética corporal e bem-estar",
+    "sessoes" : 5,
+    "preco" : 542.5,
+    "desconto" : 12.5,
+    "descricao" : "Cuidados com o corpo na estética corporal e benefícios do relaxamento físico e mental.",
+    "protocolos" : [
+      "2 sessões de Drenagem linfática 60 min (R$80)",
+      "2 sessões de Massagem modeladora zen 60 min (R$90)",
+      "1 sessão de Massagem relaxante 60 min (R$80)"
+    ]
+  },
+  {
+    "id" : "pacote2",
+    "visivel" : false,
+    "titulo" : "Pacote 2: 10 sessões de estética corporal e bem-estar",
+    "sessoes" : 10,
+    "preco" : 1054,
+    "desconto" : 15,
+    "descricao" : "Cuidados com o corpo na estética corporal e benefícios do relaxamento físico e mental.",
+    "protocolos" : [
+      "4 sessões de Drenagem linfática 60 min (R$80)",
+      "4 sessões de Massagem modeladora zen 60 min (R$90)",
+      "2 sessões de Massagem relaxante 60 min (R$80)"
+    ]
+  },
+  {
+    "id" : "pacote3",
+    "visivel" : false,
+    "titulo" : "Pacote 3: 4 sessões de estética corporal",
+    "sessoes" : 4,
+    "preco" : 450,
+    "desconto" : 10,
+    "descricao" : "O máximo em cuidados com o corpo na estética corporal.",
+    "protocolos" : [
+      "2 sessões de Drenagem linfática 60 min (R$80)",
+      "2 sessões de Massagem modeladora zen 60 min (R$90)"
+    ]
+  },
+  {
+    "id" : "pacote4",
+    "visivel" : false,
+    "titulo" : "Pacote 4: 10 sessões de estética corporal",
+    "sessoes" : 10,
+    "preco" : 1062.5,
+    "desconto" : 15,
+    "descricao" : "O máximo em cuidados com o corpo na estética corporal.",
+    "protocolos" : [
+      "5 sessões de Drenagem linfática 60 min (R$80)",
+      "5 sessões de Massagem modeladora zen 60 min (R$90)"
+    ]
+  },
+  {
+    "id" : "pacote5",
+    "visivel" : false,
+    "titulo" : "Pacote 5: 5 sessões de Drenagem linfática",
+    "sessoes" : 5,
+    "preco" : 525,
+    "desconto" : 12.5,
+    "descricao" : "O máximo em cuidados com o corpo na estética corporal somado aos benefícios do relaxameno físico e mental",
+    "protocolos" : [
+      "5 sessões de Drenagem linfática corporal 60 min (R$80)"
+    ]
+  },
+  {
+    "id" : "pacote6",
+    "visivel" : false,
+    "titulo" : "Pacote 6: 10 sessões de Drenagem linfática",
+    "sessoes" : 10,
+    "preco" : 1020,
+    "desconto" : 15,
+    "descricao" : "O máximo em cuidados com o corpo na estética corporal somado aos benefícios do relaxameno físico e mental",
+    "protocolos" : [
+      "10 sessões de Drenagem linfática corporal 60 min (R$80)"
+    ]
+  },
+  {
+    "id" : "pacote7",
+    "visivel" : false,
+    "titulo" : "Pacote 7: 5 sessões de Massagem terapêutica",
+    "sessoes" : 5,
+    "preco" : 542.5,
+    "desconto" : 12.5,
+    "descricao" : "Massagens para alívio dos desconfortos e reequíbrio enerégico e emocional.",
+    "protocolos" : [
+      "5 sessões de Massagem terapêutica 60 min (R$80)",
+      "(livre escolha entre: Shiatsu, Zen Shiatsu, Tui Na, Sueca Clássica. 2 delas com uso opcional de Ventosaterapia ou Auriculoterapia)"
+    ]
+  },
+  {
+    "id" : "pacote8",
+    "visivel" : false,
+    "titulo" : "Pacote 8: 4 sessões de Massagem relaxante",
+    "sessoes" : 4,
+    "preco" : 450,
+    "desconto" : 10,
+    "descricao" : "Massagem relaxante com pedras quentes.",
+    "protocolos" : [
+      "4 sessões de Massagem relaxante 60 min (R$80)",
+      "(livre escolha entre: Massagem relaxante com óleos essenciais, Massagem relaxante e bambuterapia, Massagem relaxante e termoterapia, 2 delas com uso opcional de escalda-pés ou pedras quentes)"
+    ]
+  },
+  {
+    "id" : "pacote9",
+    "visivel" : false,
+    "titulo" : "Pacote 9: 5 sessões de Massagem modeladora zen",
+    "sessoes" : 5,
+    "preco" : 568.75,
+    "desconto" : 12.5,
+    "descricao" : "O máximo em cuidados com o corpo na estética corporal somado aos benefícios do relaxameno físico e mental",
+    "protocolos" : [
+      "5 sessões de Massagem modeladora zen 60 min (R$80)"
+    ]
+  },
+  {
+    "id" : "pacote10",
+    "visivel" : false,
+    "titulo" : "Pacote 10: 10 sessões de Massagem modeladora zen",
+    "sessoes" : 10,
+    "preco" : 1105,
+    "desconto" : 15,
+    "descricao" : "O máximo em cuidados com o corpo na estética corporal somado aos benefícios do relaxameno físico e mental",
+    "protocolos" : [
+      "10 sessões de Massagem modeladora zen 60 min (R$80)"
+    ]
+  },
+  {
+    "id" : "pacote11",
+    "visivel" : false,
+    "titulo" : "Pacote 11: 5 sessões de estética corporal e bem estar (tempo extendido)",
+    "sessoes" : 5,
+    "preco" : 787.5,
+    "desconto" : 12.5,
+    "descricao" : "O máximo em cuidados com o corpo na estética corporal somado aos benefícios do relaxameno físico e mental",
+    "protocolos" : [
+      "5 sessões de drenagem linfática ou modeladora e massagem relaxante 90 min (R$130)"
+    ]
+  },
+  {
+    "id" : "pacote12",
+    "visivel" : false,
+    "titulo" : "Pacote 12: 10 sessões de estética corporal e bem estar (tempo extendido)",
+    "sessoes" : 10,
+    "preco" : 1530,
+    "desconto" : 15,
+    "descricao" : "O máximo em cuidados com o corpo na estética corporal somado aos benefícios do relaxameno físico e mental",
+    "protocolos" : [
+      "10 sessões de drenagem linfática ou modeladora e massagem relaxante 90 min (R$130)"
+    ]
+  },
+  {
+    "id" : "pacote13",
+    "visivel" : true,
+    "titulo" : "Plano Mensal - Drenagem / Relaxante / Terapêutica",
+    "sessoes" : 4,
+    "preco" : 396,
+    "desconto" : 26,
+    "descricao" : "Pagamento no cartão terá acréscimo de 5%",
+    "protocolos" : [
+      "4 sessões",
+      "Plano mensal dentro do período de 1 mês",
+      "Falta ou cancelamento em menos de 24h será considerado como sessão realizada, salvo emergência médica"
+    ]
+  },
+  {
+    "id" : "pacote16",
+    "visivel" : true,
+    "titulo" : "Plano Mensal - Modeladora Zen",
+    "sessoes" : 4,
+    "preco" : 418,
+    "desconto" : 27,
+    "descricao" : "Pagamento no cartão terá acréscimo de 5%",
+    "protocolos" : [
+      "4 sessões",
+      "Plano mensal dentro do período de 1 mês",
+      "Falta ou cancelamento em menos de 24h será considerado como sessão realizada, salvo emergência médica"
+    ]
+  },
+  {
+    "id" : "pacote14",
+    "visivel" : true,
+    "titulo" : "Drenagem / Relaxante / Terapêutica - 4 sessões",
+    "sessoes" : 4,
+    "preco" : 485,
+    "desconto" : 10,
+    "descricao" : "Pagamento no cartão terá acréscimo de 5%",
+    "protocolos" : [
+      "4 sessões",
+      "Pacote de 4 sessões em até 2 meses",
+      "Falta ou cancelamento em menos de 24h será considerado como sessão realizada, salvo emergência médica"
+    ]
+  },
+  {
+    "id" : "pacote17",
+    "visivel" : true,
+    "titulo" : "Modeladora Zen - 4 sessões",
+    "sessoes" : 4,
+    "preco" : 527,
+    "desconto" : 8,
+    "descricao" : "Pagamento no cartão terá acréscimo de 5%",
+    "protocolos" : [
+      "4 sessões",
+      "Pacote de 4 sessões em até 2 meses",
+      "Falta ou cancelamento em menos de 24h será considerado como sessão realizada, salvo emergência médica"
+    ]
+  },
+  {
+    "id" : "pacote15",
+    "visivel" : true,
+    "titulo" : "Drenagem / Relaxante / Terapêutica - 10 sessões",
+    "sessoes" : 10,
+    "preco" : 1044,
+    "desconto" : 16,
+    "descricao" : "Pagamento no cartão terá acréscimo de 5%",
+    "protocolos" : [
+      "10 sessões",
+      "Pacote de 10 sessões em até 4 meses",
+      "Falta ou cancelamento em menos de 24h será considerado como sessão realizada, salvo emergência médica"
+    ]
+  },
+  {
+    "id" : "pacote18",
+    "visivel" : true,
+    "titulo" : "Modeladora Zen - 10 sessões",
+    "sessoes" : 10,
+    "preco" : 1148,
+    "desconto" : 15,
+    "descricao" : "Pagamento no cartão terá acréscimo de 5%",
+    "protocolos" : [
+      "10 sessões ",
+      "Pacote de 10 sessões em até 4 meses",
+      "Falta ou cancelamento em menos de 24h será considerado como sessão realizada, salvo emergência médica"
+    ]
+  }
+
+]
