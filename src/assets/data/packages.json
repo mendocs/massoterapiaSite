@@ -212,8 +212,8 @@
     "visivel" : true,
     "titulo" : "Drenagem / Relaxante / Terapêutica - 10 sessões",
     "sessoes" : 10,
-    "preco" : 1044,
-    "desconto" : 16,
+    "preco" : 1102,
+    "desconto" : 18,
     "descricao" : "Pagamento no cartão terá acréscimo de 5%",
     "protocolos" : [
       "10 sessões",
@@ -226,7 +226,7 @@
     "visivel" : true,
     "titulo" : "Modeladora Zen - 10 sessões",
     "sessoes" : 10,
-    "preco" : 1148,
+    "preco" : 1212,
     "desconto" : 15,
     "descricao" : "Pagamento no cartão terá acréscimo de 5%",
     "protocolos" : [
